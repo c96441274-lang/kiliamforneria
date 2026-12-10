@@ -158,6 +158,17 @@ export async function solicitarRecuperacaoSenha(email: string): Promise<void> {
   }
 }
 
+export async function atualizarSenhaUsuario(novaSenha: string): Promise<void> {
+  const client = getSupabaseClient();
+  const { error } = await client.auth.updateUser({
+    password: novaSenha,
+  });
+
+  if (error) {
+    throw new Error(traduzirErroAuth(error.message));
+  }
+}
+
 export async function sairSessao(): Promise<void> {
   const client = getSupabaseClient();
   const { error } = await client.auth.signOut();

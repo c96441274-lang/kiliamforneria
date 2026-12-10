@@ -19,6 +19,8 @@ interface AuthContextValue {
   cliente: Cliente | null;
   admin: Administrador | null;
   isAdmin: boolean;
+  isPasswordRecovery: boolean;
+  clearPasswordRecovery: () => void;
   loading: boolean;
   refreshPerfil: () => Promise<void>;
   logout: () => Promise<void>;
@@ -30,6 +32,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
   const [cliente, setCliente] = useState<Cliente | null>(null);
   const [admin, setAdmin] = useState<Administrador | null>(null);
+  const [isPasswordRecovery, setIsPasswordRecovery] = useState<boolean>(() =>
+    typeof window !== 'undefined' && window.location.hash.includes('type=recovery'),
+  );
   const [loading, setLoading] = useState<boolean>(true);
 
   const carregarOuCompletarPerfil = useCallback(async (currentUser: User | null) => {
@@ -96,8 +101,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
     const {
       data: { subscription },
-    } = supabase.auth.onAuthStateChange((_event, nextSession) => {
+    } = supabase.auth.onAuthStateChange((event, nextSession) => {
       if (!ativo) return;
+      if (event === 'PASSWORD_RECOVERY') {
+        setIsPasswordRecovery(true);
+      }
       setSession(nextSession);
       carregarOuCompletarPerfil(nextSession?.user ?? null);
     });
@@ -112,11 +120,16 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     await carregarOuCompletarPerfil(session?.user ?? null);
   }, [carregarOuCompletarPerfil, session?.user]);
 
+  const clearPasswordRecovery = useCallback(() => {
+    setIsPasswordRecovery(false);
+  }, []);
+
   const logout = useCallback(async () => {
     await sairSessao();
     setSession(null);
     setCliente(null);
     setAdmin(null);
+    setIsPasswordRecovery(false);
   }, []);
 
   return (
@@ -127,6 +140,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         cliente,
         admin,
         isAdmin: Boolean(admin && admin.situacao === 'ativo'),
+        isPasswordRecovery,
+        clearPasswordRecovery,
         loading,
         refreshPerfil,
         logout,
