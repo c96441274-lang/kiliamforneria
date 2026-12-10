@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manual de Identidade Visual — KILIAM Forneria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --terracota: #B83B24;
+      --brasa: #8C2716;
+      --terracota-luz: #D94E34;
+      --carvao: #1F1B18;
+      --oliva: #4A5D3F;
+      --creme: #FAF6F0;
+      --pergaminho: #EFE7DA;
+      --ardosia: #5C534A;
+      --borda: #DED3C3;
+      --dourado: #D49A3A;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--creme);
+      color: var(--carvao);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-wrapper {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 40px 24px 72px;
+    }
+
+    /* Capa / Cabeçalho do Manual */
+    .brand-cover {
+      background: var(--carvao);
+      color: var(--creme);
+      border-radius: 18px;
+      padding: 48px 44px;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid #352E29;
+      margin-bottom: 40px;
+    }
+
+    .brand-cover::after {
+      content: "";
+      position: absolute;
+      inset: 14px;
+      border: 1px solid rgba(212, 154, 58, 0.28);
+      border-radius: 12px;
+      pointer-events: none;
+    }
+
+    .cover-kicker {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--dourado);
+      margin-bottom: 14px;
+    }
+
+    .cover-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(32px, 4.5vw, 48px);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .cover-slogan {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 20px;
+      color: var(--borda);
+      margin-bottom: 26px;
+    }
+
+    .cover-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 28px;
+      font-size: 13px;
+      color: var(--borda);
+      border-top: 1px solid rgba(222, 211, 195, 0.2);
+      padding-top: 18px;
+    }
+
+    .cover-meta strong {
+      color: var(--creme);
+      font-weight: 600;
+    }
+
+    .note-banner {
+      background: var(--pergaminho);
+      border-left: 4px solid var(--terracota);
+      border-radius: 8px;
+      padding: 14px 18px;
+      font-size: 13.5px;
+      color: var(--ardosia);
+      margin-bottom: 40px;
+    }
+
+    /* Seções */
+    .section {
+      margin-bottom: 48px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1.5px solid var(--borda);
+      padding-bottom: 10px;
+      margin-bottom: 24px;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .section-num {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--terracota);
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--carvao);
+    }
+
+    /* Grid de Logos */
+    .logo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .logo-card {
+      background: #FFFFFF;
+      border: 1px solid var(--borda);
+      border-radius: 14px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .logo-stage {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 210px;
+      border-radius: 10px;
+      padding: 16px;
+      background: var(--creme);
+      margin-bottom: 14px;
+    }
+
+    .logo-stage.dark {
+      background: var(--carvao);
+    }
+
+    .logo-stage img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .logo-caption h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .logo-caption p {
+      font-size: 13px;
+      color: var(--ardosia);
+    }
+
+    /* Paleta de Cores */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 16px;
+    }
+
+    .swatch-card {
+      background: #FFFFFF;
+      border: 1px solid var(--borda);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .swatch-color {
+      height: 88px;
+      display: flex;
+      align-items: flex-end;
+      padding: 10px 12px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    .swatch-body {
+      padding: 12px 14px;
+    }
+
+    .swatch-role {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--terracota);
+      margin-bottom: 2px;
+    }
+
+    .swatch-name {
+      font-weight: 600;
+      font-size: 14.5px;
+      margin-bottom: 4px;
+    }
+
+    .swatch-desc {
+      font-size: 12.5px;
+      color: var(--ardosia);
+      line-height: 1.45;
+    }
+
+    /* Tipografia */
+    .type-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .type-card {
+      background: #FFFFFF;
+      border: 1px solid var(--borda);
+      border-radius: 12px;
+      padding: 22px;
+    }
+
+    .type-specimen-display {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 10px 0 12px;
+      color: var(--carvao);
+    }
+
+    .type-specimen-ui {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 12px 0 14px;
+      color: var(--terracota);
+    }
+
+    .type-specimen-body {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      color: var(--ardosia);
+      margin: 10px 0 14px;
+    }
+
+    .type-meta {
+      font-size: 12.5px;
+      color: var(--ardosia);
+      border-top: 1px solid var(--pergaminho);
+      padding-top: 10px;
+    }
+
+    /* Regras de Uso */
+    .rules-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .rule-box {
+      background: #FFFFFF;
+      border: 1px solid var(--borda);
+      border-radius: 12px;
+      padding: 22px;
+    }
+
+    .rule-box h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rule-box ul {
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: var(--ardosia);
+    }
+
+    .rule-box li + li {
+      margin-top: 6px;
+    }
+
+    .tag-ok {
+      display: inline-block;
+      background: #E5F2EA;
+      color: #215A3A;
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 99px;
+      font-weight: 700;
+    }
+
+    .tag-no {
+      display: inline-block;
+      background: #FCEAE8;
+      color: #9E2118;
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 99px;
+      font-weight: 700;
+    }
+
+    /* Prancha de Aplicações */
+    .board-container {
+      background: #FFFFFF;
+      border: 1px solid var(--borda);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .board-container img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 10px;
+    }
+
+    .footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--borda);
+      font-size: 12.5px;
+      color: var(--ardosia);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    @media print {
+      body { background: #FFFFFF; }
+      .page-wrapper { padding: 12px; }
+      .brand-cover { break-inside: avoid; }
+      .section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-wrapper">
+    <!-- CAPA DO MANUAL -->
+    <header class="brand-cover">
+      <div class="cover-kicker">Manual de Identidade Visual • Apresentação Gráfica (Etapa 1)</div>
+      <h1 class="cover-title">KILIAM Forneria</h1>
+      <p class="cover-slogan">“Seu momento tem sabor.”</p>
+      <div class="cover-meta">
+        <span><strong>Projeto Acadêmico:</strong> SENAI — Técnico em Desenvolvimento de Sistemas</span>
+        <span><strong>Responsável:</strong> Davi Kiliam de Almeida</span>
+        <span><strong>Versão:</strong> 1.0 (Concepção e Branding)</span>
+      </div>
+    </header>
+
+    <div class="note-banner">
+      <strong>Nota de Etapa:</strong> Este documento é uma apresentação visual estática do <em>Manual de Marca</em> da KILIAM Forneria. Ele consolida diretrizes gráficas, tipografia, paleta cromática e exemplos demonstrativos de aplicação, não representando a implementação do sistema web.
+    </div>
+
+    <!-- 1. LOGOTIPO E VARIAÇÕES -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-num">Seção 01</div>
+          <h2 class="section-title">Logotipo Principal e Variações Oficiais</h2>
+        </div>
+      </div>
+
+      <div class="logo-grid">
+        <article class="logo-card">
+          <div class="logo-stage">
+            <img src="../assets/brand/logo-principal.svg" alt="Logotipo Principal da KILIAM Forneria" />
+          </div>
+          <div class="logo-caption">
+            <h3>Versão Principal (Institucional)</h3>
+            <p>Uso prioritário em apresentações, capas de cardápio, embalagens centrais e destaques hero.</p>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-stage">
+            <img src="../assets/brand/logo-fundo-claro.svg" alt="Logotipo da KILIAM Forneria para Fundo Claro" />
+          </div>
+          <div class="logo-caption">
+            <h3>Assinatura Horizontal — Fundo Claro</h3>
+            <p>Calibrada para cabeçalhos digitais, superfícies em Creme Farinha (#FAF6F0) e impressos claros.</p>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-stage dark">
+            <img src="../assets/brand/logo-fundo-escuro.svg" alt="Logotipo da KILIAM Forneria para Fundo Escuro" />
+          </div>
+          <div class="logo-caption">
+            <h3>Assinatura Horizontal — Fundo Escuro</h3>
+            <p>Alto contraste sobre Carvão Basalto (#1F1B18) com Terracota Luminoso (#D94E34) e Dourado Crosta.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. PALETA DE CORES -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-num">Seção 02</div>
+          <h2 class="section-title">Paleta de Cores Oficial</h2>
+        </div>
+      </div>
+
+      <div class="palette-grid">
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#B83B24; color:#FAF6F0;">#B83B24</div>
+          <div class="swatch-body">
+            <div class="swatch-role">Primária</div>
+            <div class="swatch-name">Terracota do Forno</div>
+            <div class="swatch-desc">Botões principais (CTA), preços em destaque e elementos-chave da marca.</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#8C2716; color:#FAF6F0;">#8C2716</div>
+          <div class="swatch-body">
+            <div class="swatch-role">Primária Escura</div>
+            <div class="swatch-name">Brasa Profunda</div>
+            <div class="swatch-desc">Estados de interação (hover/active) e acentos de profundidade visual.</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#1F1B18; color:#FAF6F0;">#1F1B18</div>
+          <div class="swatch-body">
+            <div class="swatch-role">Secundária</div>
+            <div class="swatch-name">Carvão Basalto</div>
+            <div class="swatch-desc">Tipografia principal, cabeçalhos, rodapés e fundos escuros institucionais.</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#4A5D3F; color:#FAF6F0;">#4A5D3F</div>
+          <div class="swatch-body">
+            <div class="swatch-role">Secundária de Apoio</div>
+            <div class="swatch-name">Oliva Fresca</div>
+            <div class="swatch-desc">Selos de ingredientes naturais, categorias vegetarianas e notas frescas.</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#FAF6F0; color:#1F1B18; border-bottom:1px solid #DED3C3;">#FAF6F0</div>
+          <div class="swatch-body">
+            <div class="swatch-role">Neutra Fundo</div>
+            <div class="swatch-name">Creme Farinha</div>
+            <div class="swatch-desc">Fundo claro predominante; oferece conforto visual e sensação artesanal.</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#EFE7DA; color:#1F1B18; border-bottom:1px solid #DED3C3;">#EFE7DA</div>
+          <div class="swatch-body">
+            <div class="swatch-role">Neutra Superfície</div>
+            <div class="swatch-name">Pergaminho Areia</div>
+            <div class="swatch-desc">Blocos de destaque suave, cartões secundários e agrupamentos visuais.</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#5C534A; color:#FAF6F0;">#5C534A</div>
+          <div class="swatch-body">
+            <div class="swatch-role">Neutra Texto</div>
+            <div class="swatch-name">Cinza Ardósia</div>
+            <div class="swatch-desc">Descrições de sabores, textos auxiliares e metadados com leitura confortável.</div>
+          </div>
+        </div>
+
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#D49A3A; color:#1F1B18;">#D49A3A</div>
+          <div class="swatch-body">
+            <div class="swatch-role">Destaque</div>
+            <div class="swatch-name">Dourado Crosta</div>
+            <div class="swatch-desc">Detalhes do emblema, selos de fermentação lenta e filetes de acabamento.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TIPOGRAFIA -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-num">Seção 03</div>
+          <h2 class="section-title">Sistema Tipográfico</h2>
+        </div>
+      </div>
+
+      <div class="type-grid">
+        <div class="type-card">
+          <div class="swatch-role">Títulos &amp; Display</div>
+          <div class="type-specimen-display">Playfair Display</div>
+          <p style="font-family:'Playfair Display', Georgia, serif; font-style:italic; color:#5C534A; margin-bottom:8px;">
+            “Seu momento tem sabor.” — Aa Bb Cc 0123456789
+          </p>
+          <div class="type-meta">
+            <strong>Pesos:</strong> 600 (SemiBold), 700 (Bold) • <strong>Fallback:</strong> Georgia, serif<br />
+            Uso em títulos principais, nome da marca e títulos de sabores no cardápio.
+          </div>
+        </div>
+
+        <div class="type-card">
+          <div class="swatch-role">Subtítulos &amp; Interface</div>
+          <div class="type-specimen-ui">Plus Jakarta Sans</div>
+          <p style="font-family:'Plus Jakarta Sans', sans-serif; font-weight:600; font-size:14px; color:#1F1B18; margin-bottom:8px;">
+            ESPECIAIS DA FORNERIA • R$ 58,00 • FINALIZAR PEDIDO
+          </p>
+          <div class="type-meta">
+            <strong>Pesos:</strong> 500, 600, 700 • <strong>Fallback:</strong> Segoe UI, Arial, sans-serif<br />
+            Uso em botões, categorias, rótulos de navegação e exibição de valores.
+          </div>
+        </div>
+
+        <div class="type-card">
+          <div class="swatch-role">Corpo de Texto</div>
+          <div style="font-family:'Inter', sans-serif; font-size:22px; font-weight:600; margin:10px 0 8px;">Inter Regular &amp; Medium</div>
+          <div class="type-specimen-body">
+            Massa de longa fermentação (48h), molho de tomate pelati italiano, mozzarella fior di latte e folhas frescas de manjericão.
+          </div>
+          <div class="type-meta">
+            <strong>Pesos:</strong> 400 (Regular), 500 (Medium), 600 • <strong>Fallback:</strong> system-ui<br />
+            Uso em descrições de produtos, formulários, regras e histórico de pedidos.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. DIRETRIZES DE APLICAÇÃO -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-num">Seção 04</div>
+          <h2 class="section-title">Orientações de Uso e Aplicações</h2>
+        </div>
+      </div>
+
+      <div class="rules-grid" style="margin-bottom:24px;">
+        <div class="rule-box">
+          <h3><span class="tag-ok">RECOMENDADO</span> Boas Práticas</h3>
+          <ul>
+            <li>Preservar margem mínima de respiro equivalente à altura da letra <strong>“K”</strong> ao redor do logotipo.</li>
+            <li>Respeitar redução mínima de <strong>180 px</strong> (versão principal) e <strong>150 px</strong> (versões horizontais).</li>
+            <li>Utilizar a versão para fundo escuro sempre que a superfície tiver baixa luminosidade.</li>
+            <li>Aplicar o emblema isolado em favicons, selos adesivos e avatares circulares.</li>
+          </ul>
+        </div>
+
+        <div class="rule-box">
+          <h3><span class="tag-no">EVITAR</span> Usos Incorretos</h3>
+          <ul>
+            <li>Distorcer, achatar ou alterar a proporção entre o emblema e a tipografia.</li>
+            <li>Substituir as cores oficiais por gradientes artificiais ou tons fora da paleta.</li>
+            <li>Aplicar sombras pesadas, contornos externos ou efeitos 3D sobre a marca.</li>
+            <li>Inserir o logotipo sobre fotografias muito detalhadas sem área de contraste ou overlay adequado.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="board-container">
+        <img src="../assets/brand/exemplos-aplicacao.svg" alt="Exemplos de Aplicação da Identidade Visual KILIAM Forneria" />
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span><strong>KILIAM Forneria</strong> — Guia Visual da Marca (Etapa 1 — SENAI)</span>
+      <span>Responsável: Davi Kiliam de Almeida • Todos os exemplos de cardápio e contato são demonstrativos</span>
+    </footer>
+  </main>
+</body>
+</html>

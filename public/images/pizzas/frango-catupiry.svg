@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Pizza Frango e Catupiry Rústico">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%"><stop offset="0%" stop-color="#352B25"/><stop offset="100%" stop-color="#171311"/></radialGradient>
+    <radialGradient id="crust" cx="45%" cy="40%" r="60%"><stop offset="0%" stop-color="#E5B063"/><stop offset="65%" stop-color="#C68034"/><stop offset="100%" stop-color="#7B4316"/></radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="400" cy="255" r="215" fill="#231D1A" stroke="#3B312B" stroke-width="4"/>
+  <circle cx="400" cy="250" r="185" fill="url(#crust)"/>
+  <circle cx="400" cy="250" r="158" fill="#D59A5B"/>
+  <!-- Frango desfiado texturizado -->
+  <g fill="#E9C28E">
+    <ellipse cx="350" cy="200" rx="35" ry="20"/><ellipse cx="450" cy="210" rx="38" ry="22"/>
+    <ellipse cx="345" cy="295" rx="36" ry="20"/><ellipse cx="445" cy="290" rx="34" ry="21"/>
+  </g>
+  <!-- Espirais cremosas de Catupiry -->
+  <g fill="none" stroke="#FFF7E4" stroke-width="14" stroke-linecap="round">
+    <path d="M 325 180 Q 400 220 475 180"/>
+    <path d="M 310 245 Q 400 285 490 245"/>
+    <path d="M 330 310 Q 400 345 470 310"/>
+  </g>
+  <!-- Salsinha fresca -->
+  <g fill="#4E733B">
+    <circle cx="375" cy="235" r="5"/><circle cx="425" cy="255" r="5"/>
+    <circle cx="400" cy="195" r="4.5"/><circle cx="390" cy="300" r="4.5"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Pizza Portuguesa do Forno">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%"><stop offset="0%" stop-color="#352B25"/><stop offset="100%" stop-color="#171311"/></radialGradient>
+    <radialGradient id="crust" cx="45%" cy="40%" r="60%"><stop offset="0%" stop-color="#E5B063"/><stop offset="65%" stop-color="#C68034"/><stop offset="100%" stop-color="#7B4316"/></radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="400" cy="255" r="215" fill="#231D1A" stroke="#3B312B" stroke-width="4"/>
+  <circle cx="400" cy="250" r="185" fill="url(#crust)"/>
+  <circle cx="400" cy="250" r="158" fill="#F5E1B8"/>
+  <!-- Presunto e pimentão -->
+  <g fill="#D57A76" opacity="0.9">
+    <rect x="330" y="185" width="38" height="22" rx="4" transform="rotate(15 330 185)"/>
+    <rect x="430" y="190" width="40" height="22" rx="4" transform="rotate(-20 430 190)"/>
+    <rect x="320" y="280" width="40" height="22" rx="4" transform="rotate(-12 320 280)"/>
+    <rect x="435" y="285" width="36" height="22" rx="4" transform="rotate(24 435 285)"/>
+  </g>
+  <!-- Ovos cozidos fatiados -->
+  <g>
+    <circle cx="365" cy="240" r="20" fill="#FFFDF7"/><circle cx="365" cy="240" r="10" fill="#E8A932"/>
+    <circle cx="445" cy="245" r="20" fill="#FFFDF7"/><circle cx="445" cy="245" r="10" fill="#E8A932"/>
+    <circle cx="402" cy="175" r="18" fill="#FFFDF7"/><circle cx="402" cy="175" r="9" fill="#E8A932"/>
+    <circle cx="395" cy="318" r="19" fill="#FFFDF7"/><circle cx="395" cy="318" r="9.5" fill="#E8A932"/>
+  </g>
+  <!-- Azeitonas pretas e ervilhas -->
+  <g fill="#262220">
+    <circle cx="325" cy="235" r="8"/><circle cx="475" cy="255" r="8"/>
+    <circle cx="410" cy="255" r="8"/><circle cx="360" cy="295" r="8"/>
+  </g>
+  <g fill="#648947">
+    <circle cx="395" cy="212" r="5"/><circle cx="430" cy="275" r="5"/>
+    <circle cx="342" cy="260" r="5"/><circle cx="458" cy="215" r="5"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Pizza Burrata e Parma">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%"><stop offset="0%" stop-color="#352B25"/><stop offset="100%" stop-color="#171311"/></radialGradient>
+    <radialGradient id="crust" cx="45%" cy="40%" r="60%"><stop offset="0%" stop-color="#E5B063"/><stop offset="65%" stop-color="#C68034"/><stop offset="100%" stop-color="#7B4316"/></radialGradient>
+    <radialGradient id="burrata" cx="40%" cy="35%" r="65%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="70%" stop-color="#F7EFE0"/><stop offset="100%" stop-color="#DECBB0"/></radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="400" cy="255" r="215" fill="#231D1A" stroke="#3B312B" stroke-width="4"/>
+  <circle cx="400" cy="250" r="185" fill="url(#crust)"/>
+  <circle cx="400" cy="250" r="158" fill="#C44127"/>
+  <!-- Presunto Parma -->
+  <g fill="#C86D67" stroke="#A64E4A" stroke-width="1.5" opacity="0.92">
+    <path d="M 290 215 Q 325 170 365 200 Q 335 235 290 215 Z"/>
+    <path d="M 435 180 Q 485 175 505 220 Q 455 225 435 180 Z"/>
+    <path d="M 285 280 Q 320 330 370 310 Q 345 270 285 280 Z"/>
+    <path d="M 445 315 Q 500 310 510 265 Q 460 270 445 315 Z"/>
+  </g>
+  <!-- Rúcula fresca -->
+  <g fill="#4E6D3B">
+    <ellipse cx="330" cy="250" rx="20" ry="7" transform="rotate(-30 330 250)"/>
+    <ellipse cx="470" cy="245" rx="20" ry="7" transform="rotate(24 470 245)"/>
+    <ellipse cx="400" cy="160" rx="18" ry="6.5" transform="rotate(8 400 160)"/>
+    <ellipse cx="400" cy="340" rx="19" ry="6.5" transform="rotate(-12 400 340)"/>
+  </g>
+  <!-- Burrata Central Cremosa -->
+  <ellipse cx="400" cy="250" rx="52" ry="46" fill="url(#burrata)" stroke="#D4C2A8" stroke-width="2"/>
+  <path d="M 380 232 Q 400 220 420 232" fill="none" stroke="#E5D5BC" stroke-width="2.5"/>
+  <circle cx="395" cy="245" r="3" fill="#4E6D3B"/>
+  <circle cx="412" cy="256" r="2.5" fill="#1F1B18" opacity="0.6"/>
+</svg>

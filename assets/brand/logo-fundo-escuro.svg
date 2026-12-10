@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 180" width="580" height="180" role="img" aria-labelledby="title-escuro desc-escuro">
+  <title id="title-escuro">KILIAM Forneria — Versão para Fundo Escuro</title>
+  <desc id="desc-escuro">Assinatura horizontal da marca KILIAM Forneria adaptada com alto contraste para superfícies escuras em Carvão Basalto.</desc>
+
+  <!-- Superfície de fundo escuro (#1F1B18) -->
+  <rect x="1" y="1" width="578" height="178" rx="14" fill="#1F1B18" stroke="#362F2A" stroke-width="1.5"/>
+
+  <!-- Emblema adaptado para fundo escuro -->
+  <g id="emblema-escuro" transform="translate(42, 34)">
+    <path d="M 22 90 L 22 52 A 38 38 0 0 1 98 52 L 98 90" fill="none" stroke="#FAF6F0" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M 31 90 L 31 53 A 29 29 0 0 1 89 53 L 89 90" fill="none" stroke="#D49A3A" stroke-width="1.8" stroke-linecap="round"/>
+    <rect x="14" y="92" width="92" height="5.5" rx="2.75" fill="#FAF6F0"/>
+    <!-- Terracota luminoso para contraste ideal sobre fundo escuro -->
+    <path d="M 60 30 L 76 72 Q 60 66 44 72 Z" fill="#D94E34"/>
+    <path d="M 41 77 Q 60 85 79 77" fill="none" stroke="#D49A3A" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="57" cy="55" r="2.6" fill="#1F1B18"/>
+    <circle cx="64" cy="62" r="2.1" fill="#1F1B18"/>
+    <path d="M 60 43 C 62 43 63.5 45 60 47.5 C 56.5 45 58 43 60 43 Z" fill="#7D996B"/>
+  </g>
+
+  <!-- Divisor vertical -->
+  <line x1="184" y1="40" x2="184" y2="140" stroke="#D49A3A" stroke-width="1.5" opacity="0.65"/>
+
+  <!-- Bloco tipográfico horizontal -->
+  <g id="texto-escuro" transform="translate(212, 0)">
+    <text x="0" y="84" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" letter-spacing="8" fill="#FAF6F0">KILIAM</text>
+    <text x="2" y="110" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="7.2" fill="#D49A3A">FORNERIA</text>
+    <text x="2" y="138" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" font-weight="500" letter-spacing="0.5" fill="#DED3C3">Seu momento tem sabor.</text>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Corniccione com Azeite de Ervas">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%"><stop offset="0%" stop-color="#352B25"/><stop offset="100%" stop-color="#171311"/></radialGradient>
+    <linearGradient id="stick" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#E2AE5F"/><stop offset="100%" stop-color="#B9732B"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <!-- Tábua rústica -->
+  <rect x="130" y="110" width="540" height="290" rx="28" fill="#2A211C" stroke="#46372F" stroke-width="3"/>
+  <!-- Cornicciones crocantes -->
+  <g fill="url(#stick)" stroke="#8A4F19" stroke-width="2">
+    <rect x="180" y="150" width="230" height="34" rx="17" transform="rotate(-6 180 150)"/>
+    <rect x="175" y="210" width="245" height="34" rx="17" transform="rotate(3 175 210)"/>
+    <rect x="185" y="270" width="235" height="34" rx="17" transform="rotate(-4 185 270)"/>
+    <rect x="190" y="325" width="220" height="34" rx="17" transform="rotate(5 190 325)"/>
+  </g>
+  <!-- Tigela molho pelati -->
+  <circle cx="545" cy="195" r="56" fill="#FAF6F0" stroke="#DED3C3" stroke-width="4"/>
+  <circle cx="545" cy="195" r="44" fill="#B83B24"/>
+  <!-- Tigela azeite de ervas -->
+  <circle cx="545" cy="325" r="52" fill="#FAF6F0" stroke="#DED3C3" stroke-width="4"/>
+  <circle cx="545" cy="325" r="40" fill="#B49F32"/>
+  <circle cx="540" cy="320" r="4" fill="#4A5D3F"/>
+  <circle cx="556" cy="332" r="3.5" fill="#4A5D3F"/>
+</svg>
